@@ -1,0 +1,4 @@
+type,id,username,email,password
+Administrator,1,ashe,axel.rincon@uptc.edu.co,1234
+Customer,2,juan,juan@email.com,abcd
+Supplier,3,karina,karina@email.com,5678

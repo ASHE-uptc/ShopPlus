@@ -1,0 +1,11 @@
+id,name,price,stock
+1,Laptop,2500.00,12
+2,Mouse,45.99,50
+3,Teclado,120.50,30
+4,Monitor,780.00,15
+5,Disco,310.00,25
+6,Auriculares,260.75,20
+7,Impresora,540.00,10
+8,Memoria,60.00,80
+9,Silla,950.00,8
+10,Router,420.00,18
